@@ -1,0 +1,20 @@
+{
+  "name": "penaltis-prototipo",
+  "version": "1.0.0",
+  "description": "Prototipo fase 0: penaltis 1v1 en vivo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/integration.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
