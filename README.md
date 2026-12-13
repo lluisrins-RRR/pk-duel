@@ -3,7 +3,7 @@
 Penaltis 1v1 en el navegador. Las partidas en vivo son siempre contra personas reales.
 También hay un modo **entrenamiento contra la máquina**, que se anuncia siempre como tal y no cuenta en estadísticas ni clasificaciones.
 
-En producción: https://pk-duel.vercel.app
+En producción: https://pk-duel.vercel.app (se publica sola con cada push a `main`).
 
 ## Arquitectura
 - `public/`: el juego (HTML + canvas, sin dependencias). Se publica tal cual en Vercel (`vercel.json` → `outputDirectory: public`).
